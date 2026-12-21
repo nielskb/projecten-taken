@@ -1,0 +1,36 @@
+# Directeur Sportif
+## Taken
+- [ ] Dubbele boekingen en drie grote rondes: fix afronden
+- [ ] Release 0.11.0 rond 28 dec: tests, sim en deploy
+- [ ] Herstel tijdens vooruit gesimuleerde rittenkoers
+- [ ] Routes 2027 invoeren zodra PCS ze publiceert
+- [ ] Routes Rwanda, Flèche du Sud en ZLM Tour aanvullen
+- [ ] NXT Classic naar half juni 2027 verplaatsen
+- [ ] Slovenië en CRO Race: rit eraf als route 2027 bekend is
+- [ ] TPP terug naar WorldTeam als het CAS-beroep slaagt
+- [ ] Bug B4: import bij volle opslag geeft verkeerde melding
+- [ ] Bugs B5, B6 en B8: opslag, foutvanger en alerts
+- [ ] Iconen als echte PNG in de juiste maten
+- [ ] Oorzaak niet-herhaalbare simulatieruns vinden
+- [ ] Eén migratieketen in Save.laden()
+- [ ] Spellogica uit Save.opslaan() halen
+- [ ] Fonts zelf hosten en zoomblokkade weghalen
+- [ ] Redirect workers.dev met exportmelding
+- [ ] GitHub Actions: tests bij elke push
+## Ideeën
+- [ ] Rennersrollen: lead-out en bergescorte
+- [ ] Rennersrollen: wegkapitein, mentor en vaste kopman
+- [ ] Vermoeidheid: frisheid plus seizoensbelasting
+- [ ] Plafond op koersdagen per rol
+- [ ] Klasse 1 aanvullen met opleidingsploegen
+- [ ] Tien Continental-ploegen toevoegen
+- [ ] Overgangsjaar voor TV-geld na degradatie
+- [ ] Sterkere selectie bij Simuleer koers
+- [ ] Opslag naar IndexedDB
+- [ ] index.html opsplitsen in losse scripts
+- [ ] Vertaling via t("sleutel") in plaats van zoek-en-vervang
+- [ ] Eregalerij en records over seizoenen heen
+- [ ] Seizoensdoelen met beloningen
+- [ ] Blessuregevoeligheid per renner
+- [ ] Seizoensoverzicht delen als afbeelding
+- [ ] Vrouwenploeg of U23 als tweede spelmodus
