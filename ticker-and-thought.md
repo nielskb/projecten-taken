@@ -1,0 +1,37 @@
+# Ticker & Thought
+## Taken
+- [ ] Promotieplan januari voorbereiden (Meta en Reddit)
+- [ ] Bestaande kosten invoeren in Financiën
+- [ ] PDT koppelen met een geplakt token testen
+- [ ] Instellingen: grijze regel per rij nakijken
+- [ ] Systeembalken op de telefoon nakijken
+- [ ] Terugblik op telefoon, gedaan op laptop testen
+- [ ] Privacyverklaring: zin over mailsamenvatting beslissen
+- [ ] 28 maart 2027: ochtendtaak naar 05:00 UTC zetten
+## Ideeën
+- [ ] Terugknop en terugvegen door de hele app
+- [ ] Vanuit een gedachte een besluit maken
+- [ ] Werk op de achtergrond (back-up, PDT, sync)
+- [ ] Meten: hoeveel tikken kost een notitie
+- [ ] Statistieken en grafieken over gevoel en acties
+- [ ] AI-reflectie, alleen met toestemming per keer
+- [ ] E-mailmeldingen voor reflecties
+- [ ] Oude versies teruglezen bij bewerken
+- [ ] Extra talen: Duits, Frans, Spaans
+- [ ] Schrijfherinnering op een zelfgekozen moment
+- [ ] Inloggen met Apple
+- [ ] Passkeys in Google Wachtwoordmanager testen (PRF)
+- [ ] Logo's bijwerken via webhooks van Logo.dev
+- [ ] Melding "dit logo klopt niet"
+- [ ] Landingspagina: demomodus zonder kluis
+- [ ] Landingspagina: anonieme bezoekersteller
+- [ ] Landingspagina: Engels deelplaatje
+- [ ] Tekstronde: vaktaal vervangen
+- [ ] Optionele tweestapsverificatie met authenticator
+- [ ] Passkey als inlog voor het account
+- [ ] Pro: export naar PDF of Word
+- [ ] Pro: weekoverzicht openstaande terugblikken
+- [ ] Slimmer samenvoegen bij conflicten (per veld)
+- [ ] Melding te kort kluiswachtwoord opvallender
+- [ ] Terugblik herzien: nieuw moment op een terugblik
+- [ ] Prijs van Pro bepalen
