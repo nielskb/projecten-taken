@@ -1,7 +1,6 @@
 # Ticker & Thought
 ## Taken
 - [ ] Promotieplan januari voorbereiden (Meta en Reddit)
-- [ ] Bestaande kosten invoeren in Financiën
 - [ ] PDT koppelen met een geplakt token testen
 - [ ] Instellingen: grijze regel per rij nakijken
 - [ ] Systeembalken op de telefoon nakijken
