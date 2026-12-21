@@ -1,8 +1,8 @@
 # Directeur Sportif
 ## Taken
-- [ ] Dubbele boekingen en drie grote rondes: fix afronden
+- [x] Dubbele boekingen en drie grote rondes: fix afronden
 - [ ] Release 0.11.0 rond 28 dec: tests, sim en deploy
-- [ ] Herstel tijdens vooruit gesimuleerde rittenkoers
+- [x] Herstel tijdens vooruit gesimuleerde rittenkoers
 - [ ] Routes 2027 invoeren zodra PCS ze publiceert
 - [ ] Routes Rwanda, Flèche du Sud en ZLM Tour aanvullen
 - [ ] NXT Classic naar half juni 2027 verplaatsen
@@ -20,9 +20,10 @@
 ## Ideeën
 - [ ] Rennersrollen: lead-out en bergescorte
 - [ ] Rennersrollen: wegkapitein, mentor en vaste kopman
-- [ ] Vermoeidheid: frisheid plus seizoensbelasting
-- [ ] Plafond op koersdagen per rol
-- [ ] Klasse 1 aanvullen met opleidingsploegen
+- [x] Vermoeidheid: frisheid plus seizoensbelasting
+- [x] Plafond op koersdagen per rol
+- [x] Klasse 1 aanvullen met opleidingsploegen
+- [x] Twee U23-renners lenen uit eigen opleiding
 - [ ] Tien Continental-ploegen toevoegen
 - [ ] Overgangsjaar voor TV-geld na degradatie
 - [ ] Sterkere selectie bij Simuleer koers
