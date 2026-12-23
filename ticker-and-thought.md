@@ -1,6 +1,7 @@
 # Ticker & Thought
 ## Taken
 - [ ] Promotieplan januari voorbereiden (Meta en Reddit)
+- [ ] Tekstronde: moeilijke woorden in de app vervangen
 - [ ] Privacyverklaring: zin over mailsamenvatting beslissen
 - [ ] 28 maart 2027: ochtendtaak naar 05:00 UTC zetten
 ## Ideeën
@@ -10,17 +11,15 @@
 - [ ] Statistieken en grafieken over gevoel en acties
 - [ ] AI-reflectie, alleen met toestemming per keer
 - [ ] E-mailmeldingen voor reflecties
-- [ ] Oude versies teruglezen bij bewerken
+- [ ] Pro: oude versies van een notitie teruglezen
 - [ ] Extra talen: Duits, Frans, Spaans
-- [ ] Schrijfherinnering op een zelfgekozen moment
+- [ ] Herinnering om een notitie te maken, zelf in te stellen
 - [ ] Inloggen met Apple
-- [ ] Passkeys in Google Wachtwoordmanager testen (PRF)
 - [ ] Logo's bijwerken via webhooks van Logo.dev
 - [ ] Melding "dit logo klopt niet"
 - [ ] Landingspagina: demomodus zonder kluis
 - [ ] Landingspagina: anonieme bezoekersteller
 - [ ] Landingspagina: Engels deelplaatje
-- [ ] Tekstronde: vaktaal vervangen
 - [ ] Optionele tweestapsverificatie met authenticator
 - [ ] Passkey als inlog voor het account
 - [ ] Pro: export naar PDF of Word
