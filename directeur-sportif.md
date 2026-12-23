@@ -18,6 +18,8 @@
 - [ ] Fonts zelf hosten en zoomblokkade weghalen
 - [ ] Redirect workers.dev met exportmelding
 - [ ] GitHub Actions: tests bij elke push
+- [ ] Release 0.9.45 live zetten
+- [ ] Cloudflare-instellingen nalopen
 ## Ideeën
 - [ ] Rennersrollen: lead-out en bergescorte
 - [ ] Rennersrollen: wegkapitein, mentor en vaste kopman
