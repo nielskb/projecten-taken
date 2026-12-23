@@ -8,8 +8,8 @@
 - [ ] NXT Classic naar half juni 2027 verplaatsen
 - [ ] Slovenië en CRO Race: rit eraf als route 2027 bekend is
 - [ ] TPP terug naar WorldTeam als het CAS-beroep slaagt
-- [ ] Bug B4: import bij volle opslag geeft verkeerde melding
-- [ ] Bugs B5, B6 en B8: opslag, foutvanger en alerts
+- [x] Bug B4: import bij volle opslag geeft verkeerde melding
+- [x] Bugs B5, B6 en B8: opslag, foutvanger en alerts
 - [ ] Dubbele renners in U23 en profploeg opruimen
 - [ ] Iconen als echte PNG in de juiste maten
 - [ ] Oorzaak niet-herhaalbare simulatieruns vinden
