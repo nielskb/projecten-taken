@@ -24,7 +24,7 @@
 - [x] Plafond op koersdagen per rol
 - [x] Klasse 1 aanvullen met opleidingsploegen
 - [x] Twee U23-renners lenen uit eigen opleiding
-- [ ] Tien Continental-ploegen: data aanleveren, dan bouwen
+- [ ] Tien Continental-ploegen bouwen
 - [ ] Overgangsjaar voor TV-geld na degradatie
 - [ ] Sterkere selectie bij Simuleer koers
 - [ ] Opslag naar IndexedDB
