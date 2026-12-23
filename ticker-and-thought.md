@@ -2,9 +2,9 @@
 ## Taken
 - [ ] Promotieplan januari voorbereiden (Meta en Reddit)
 - [x] PDT koppelen met een geplakt token testen
-- [ ] Instellingen: grijze regel per rij nakijken
-- [ ] Systeembalken op de telefoon nakijken
-- [ ] Terugblik op telefoon, gedaan op laptop testen
+- [x] Instellingen: grijze regel per rij nakijken
+- [x] Systeembalken op de telefoon nakijken
+- [x] Terugblik op telefoon, gedaan op laptop testen
 - [ ] Privacyverklaring: zin over mailsamenvatting beslissen
 - [ ] 28 maart 2027: ochtendtaak naar 05:00 UTC zetten
 ## Ideeën
@@ -33,4 +33,5 @@
 - [ ] Slimmer samenvoegen bij conflicten (per veld)
 - [ ] Melding te kort kluiswachtwoord opvallender
 - [ ] Terugblik herzien: nieuw moment op een terugblik
+- [ ] Donkere onderbalk op Android, zodra Chrome het kan
 - [ ] Prijs van Pro bepalen
