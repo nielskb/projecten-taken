@@ -22,6 +22,8 @@
 - [x] Undefined bij U23-stand van oude seizoenen
 - [x] Release 0.9.45 live zetten
 - [x] Beveiliging samenvoegen met versie 0.11.0
+- [ ] Bug: eigen U23 kaapt talent, ook als ploeg vol is
+- [ ] Rennerskaart: jaren in opleidingsploeg tonen
 ## Ideeën
 - [ ] Rennersrollen: lead-out en bergescorte
 - [ ] Rennersrollen: wegkapitein, mentor en vaste kopman
