@@ -10,6 +10,7 @@
 - [ ] TPP terug naar WorldTeam als het CAS-beroep slaagt
 - [ ] Bug B4: import bij volle opslag geeft verkeerde melding
 - [ ] Bugs B5, B6 en B8: opslag, foutvanger en alerts
+- [ ] Dubbele renners in U23 en profploeg opruimen
 - [ ] Iconen als echte PNG in de juiste maten
 - [ ] Oorzaak niet-herhaalbare simulatieruns vinden
 - [ ] Eén migratieketen in Save.laden()
@@ -24,7 +25,7 @@
 - [x] Plafond op koersdagen per rol
 - [x] Klasse 1 aanvullen met opleidingsploegen
 - [x] Twee U23-renners lenen uit eigen opleiding
-- [ ] Tien Continental-ploegen bouwen
+- [x] Tien Continental-ploegen bouwen
 - [ ] Overgangsjaar voor TV-geld na degradatie
 - [ ] Sterkere selectie bij Simuleer koers
 - [ ] Opslag naar IndexedDB
