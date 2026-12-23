@@ -7,7 +7,6 @@
 - [ ] Terugknop en terugvegen door de hele app
 - [ ] Vanuit een gedachte een besluit maken
 - [ ] Werk op de achtergrond (back-up, PDT, sync)
-- [ ] Meten: hoeveel tikken kost een notitie
 - [ ] Statistieken en grafieken over gevoel en acties
 - [ ] AI-reflectie, alleen met toestemming per keer
 - [ ] E-mailmeldingen voor reflecties
