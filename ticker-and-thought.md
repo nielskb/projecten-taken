@@ -1,7 +1,7 @@
 # Ticker & Thought
 ## Taken
 - [ ] Promotieplan januari voorbereiden (Meta en Reddit)
-- [ ] PDT koppelen met een geplakt token testen
+- [x] PDT koppelen met een geplakt token testen
 - [ ] Instellingen: grijze regel per rij nakijken
 - [ ] Systeembalken op de telefoon nakijken
 - [ ] Terugblik op telefoon, gedaan op laptop testen
