@@ -1,10 +1,6 @@
 # Ticker & Thought
 ## Taken
 - [ ] Promotieplan januari voorbereiden (Meta en Reddit)
-- [x] PDT koppelen met een geplakt token testen
-- [x] Instellingen: grijze regel per rij nakijken
-- [x] Systeembalken op de telefoon nakijken
-- [x] Terugblik op telefoon, gedaan op laptop testen
 - [ ] Privacyverklaring: zin over mailsamenvatting beslissen
 - [ ] 28 maart 2027: ochtendtaak naar 05:00 UTC zetten
 ## Ideeën
