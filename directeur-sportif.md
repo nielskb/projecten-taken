@@ -20,7 +20,6 @@
 - [ ] GitHub Actions: tests bij elke push
 - [x] Release 0.9.45 live zetten
 - [x] Beveiliging samenvoegen met versie 0.11.0
-- [ ] Cloudflare-instellingen nalopen
 ## Ideeën
 - [ ] Rennersrollen: lead-out en bergescorte
 - [ ] Rennersrollen: wegkapitein, mentor en vaste kopman
