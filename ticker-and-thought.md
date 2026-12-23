@@ -6,7 +6,6 @@
 - [ ] 28 maart 2027: ochtendtaak naar 05:00 UTC zetten
 ## Ideeën
 - [ ] Terugknop en terugvegen door de hele app
-- [ ] Vanuit een gedachte een besluit maken
 - [ ] Werk op de achtergrond (back-up, PDT, sync)
 - [ ] Statistieken en grafieken over gevoel en acties
 - [ ] AI-reflectie, alleen met toestemming per keer
