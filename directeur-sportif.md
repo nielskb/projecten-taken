@@ -4,6 +4,9 @@
 - [ ] Release 0.11.0 rond 28 dec: tests, sim en deploy
 - [x] Testsite voor de 2027-update online zetten
 - [ ] 2027-update doorlichten op de testsite
+- [ ] Live koers: scrollen en profiel bij keuzes herstellen
+- [ ] Live koers: vaste indeling, 5 meldingen en groepen
+- [ ] Live koers: bij keuzes eerst wie, dan wat
 - [x] Herstel tijdens vooruit gesimuleerde rittenkoers
 - [ ] Routes 2027 invoeren zodra PCS ze publiceert
 - [ ] Routes Rwanda, Flèche du Sud en ZLM Tour aanvullen
