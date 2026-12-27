@@ -16,8 +16,9 @@
 - [ ] TPP terug naar WorldTeam als het CAS-beroep slaagt
 - [x] Bug B4: import bij volle opslag geeft verkeerde melding
 - [x] Bugs B5, B6 en B8: opslag, foutvanger en alerts
-- [ ] Dubbele renners in U23 en profploeg opruimen
-- [ ] Bug: marktregels op datum werken niet in 2027
+- [x] Dubbele renners in U23 en profploeg opruimen
+- [x] Bug: marktregels op datum werken niet in 2027
+- [ ] Eigen ingreep en markt proefspelen op de testsite
 - [ ] Iconen als echte PNG in de juiste maten
 - [ ] Oorzaak niet-herhaalbare simulatieruns vinden
 - [ ] Eén migratieketen in Save.laden()
@@ -32,10 +33,10 @@
 - [x] Bug: eigen U23 kaapt talent, ook als ploeg vol is
 - [x] Rennerskaart: jaren in opleidingsploeg tonen
 ## Ideeën
-- [ ] Live koers: eigen ingreep per koers, 55% kans
-- [ ] Markt: één bod per speeldag, AI-ploegen bieden mee
-- [ ] Zien welke ploegen mijn aflopende renners willen
-- [ ] Motivatie: koersdagen en type koers tellen mee
+- [x] Live koers: eigen ingreep per koers, 55% kans
+- [x] Markt: één bod per speeldag, AI-ploegen bieden mee
+- [x] Zien welke ploegen mijn aflopende renners willen
+- [x] Motivatie: koersdagen en type koers tellen mee
 - [ ] Rennersrollen: lead-out en bergescorte
 - [ ] Rennersrollen: wegkapitein, mentor en vaste kopman
 - [x] Vermoeidheid: frisheid plus seizoensbelasting
