@@ -7,7 +7,7 @@
 - [x] Live koers: scrollen en profiel bij keuzes herstellen
 - [x] Live koers: vaste indeling, 5 meldingen en groepen
 - [x] Live koers: bij keuzes eerst wie, dan wat
-- [ ] Live koers: vroege aanval zichtbaar en met drie uitkomsten
+- [x] Live koers: vroege aanval zichtbaar en met drie uitkomsten
 - [x] Herstel tijdens vooruit gesimuleerde rittenkoers
 - [ ] Routes 2027 invoeren zodra PCS ze publiceert
 - [ ] Routes Rwanda, Flèche du Sud en ZLM Tour aanvullen
