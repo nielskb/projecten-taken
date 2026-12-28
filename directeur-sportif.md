@@ -19,7 +19,7 @@
 - [x] Dubbele renners in U23 en profploeg opruimen
 - [x] Bug: marktregels op datum werken niet in 2027
 - [ ] Eigen ingreep en markt proefspelen op de testsite
-- [ ] U23-kaarten en uitslagen naar de testsite
+- [x] U23-kaarten en uitslagen naar de testsite
 - [ ] Iconen als echte PNG in de juiste maten
 - [ ] Oorzaak niet-herhaalbare simulatieruns vinden
 - [ ] Eén migratieketen in Save.laden()
