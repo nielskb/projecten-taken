@@ -20,6 +20,8 @@
 - [x] Bug: marktregels op datum werken niet in 2027
 - [ ] Eigen ingreep en markt proefspelen op de testsite
 - [x] U23-kaarten en uitslagen naar de testsite
+- [ ] Bug: gestopte renners zonder naam in oude uitslagen
+- [ ] Bug: zegeteller telt truien mee als zege
 - [ ] Iconen als echte PNG in de juiste maten
 - [ ] Oorzaak niet-herhaalbare simulatieruns vinden
 - [ ] Eén migratieketen in Save.laden()
@@ -54,6 +56,6 @@
 - [ ] Eregalerij en records over seizoenen heen
 - [ ] Seizoensdoelen met beloningen
 - [ ] Blessuregevoeligheid per renner
-- [ ] Jaarverslag als kaarten, in de stijl van een jaaroverzicht
+- [ ] Jaarverslag als kaarten: voorbeeld beoordelen
 - [ ] Seizoensoverzicht delen als afbeelding
 - [ ] Vrouwenploeg of U23 als tweede spelmodus
