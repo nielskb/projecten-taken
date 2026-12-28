@@ -24,6 +24,9 @@
 - [x] Bug: zegeteller telt truien mee als zege
 - [ ] Jaarverslag proefspelen op de testsite
 - [ ] Bug: materiaaldoel wordt pas na de transfers geteld
+- [ ] Bug: jaarknop op rennerskaart werkt maar één keer
+- [ ] Markt: eigen kopje voor renners met een bod
+- [ ] Sponsordoelen hoger voor sterke ploegen
 - [ ] Iconen als echte PNG in de juiste maten
 - [ ] Oorzaak niet-herhaalbare simulatieruns vinden
 - [ ] Eén migratieketen in Save.laden()
