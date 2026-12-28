@@ -54,5 +54,6 @@
 - [ ] Eregalerij en records over seizoenen heen
 - [ ] Seizoensdoelen met beloningen
 - [ ] Blessuregevoeligheid per renner
+- [ ] Jaarverslag als kaarten, in de stijl van een jaaroverzicht
 - [ ] Seizoensoverzicht delen als afbeelding
 - [ ] Vrouwenploeg of U23 als tweede spelmodus
