@@ -1,9 +1,5 @@
 # Ticker & Thought
 ## Taken
-- [ ] Promotieplan: vier keuzes maken (docs/promotieplan.md)
-- [ ] Aanmelden testen vanuit Instagram en Reddit op de telefoon
-- [ ] Pagina en advertentieaccount bij Meta aanmaken
-- [ ] Advertentieaccount bij Reddit aanmaken
 - [ ] Tekstronde: moeilijke woorden in de app vervangen
 - [ ] Privacyverklaring: zin over mailsamenvatting beslissen
 - [ ] 28 maart 2027: ochtendtaak naar 05:00 UTC zetten
@@ -30,4 +26,5 @@
 - [ ] Melding te kort kluiswachtwoord opvallender
 - [ ] Terugblik herzien: nieuw moment op een terugblik
 - [ ] Donkere onderbalk op Android, zodra Chrome het kan
+- [ ] Melding bij openen binnen Instagram, Facebook of Reddit
 - [ ] Prijs van Pro bepalen
