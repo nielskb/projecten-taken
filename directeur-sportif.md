@@ -1,7 +1,7 @@
 # Directeur Sportif
 ## Taken
 - [x] Dubbele boekingen en drie grote rondes: fix afronden
-- [ ] Release 0.11.0 live zetten
+- [x] Release 0.11.0 live zetten
 - [ ] Reddit-posts 0.11.0 plaatsen na livegang
 - [ ] Bug: leeggekochte ploeg geeft dubbele renners
 - [x] Echte saves uit 0.9.45 testen in 0.11.0
@@ -9,7 +9,7 @@
 - [x] Changelogpagina op directeursportif.app/changelog
 - [x] Offline versie: changelog mag het spel niet vervangen
 - [x] Testsite voor de 2027-update online zetten
-- [ ] 2027-update doorlichten op de testsite
+- [x] 2027-update doorlichten op de testsite
 - [x] Live koers: scrollen en profiel bij keuzes herstellen
 - [x] Live koers: vaste indeling, 5 meldingen en groepen
 - [x] Live koers: bij keuzes eerst wie, dan wat
