@@ -52,6 +52,8 @@
 - [x] Bug: eigen U23 kaapt talent, ook als ploeg vol is
 - [x] Rennerskaart: jaren in opleidingsploeg tonen
 ## Ideeën
+- [ ] Mail over uitnodigingen voor Conti- en ProTeams
+- [ ] Elke Conti-ploeg minstens een paar uitnodigingen
 - [x] U23: zelfde rennerskaart en volledige uitslagen
 - [x] Live koers: eigen ingreep per koers, 55% kans
 - [x] Markt: één bod per speeldag, AI-ploegen bieden mee
