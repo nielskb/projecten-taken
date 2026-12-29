@@ -1,5 +1,7 @@
 # Directeur Sportif
 ## Taken
+- [ ] v0.11.1 (uitnodigingen) committen en live zetten
+- [ ] Bug: soms U23-renner met naam van een prof
 - [x] Dubbele boekingen en drie grote rondes: fix afronden
 - [x] Release 0.11.0 live zetten
 - [ ] Reddit-posts 0.11.0 plaatsen na livegang
@@ -52,8 +54,8 @@
 - [x] Bug: eigen U23 kaapt talent, ook als ploeg vol is
 - [x] Rennerskaart: jaren in opleidingsploeg tonen
 ## Ideeën
-- [ ] Mail over uitnodigingen voor Conti- en ProTeams
-- [ ] Elke Conti-ploeg minstens een paar uitnodigingen
+- [x] Mail over uitnodigingen voor Conti- en ProTeams
+- [x] Elke Conti-ploeg minstens drie uitnodigingen
 - [x] U23: zelfde rennerskaart en volledige uitslagen
 - [x] Live koers: eigen ingreep per koers, 55% kans
 - [x] Markt: één bod per speeldag, AI-ploegen bieden mee
