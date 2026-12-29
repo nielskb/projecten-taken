@@ -2,6 +2,10 @@
 ## Taken
 - [x] Dubbele boekingen en drie grote rondes: fix afronden
 - [ ] Release 0.11.0 rond 28 dec: tests, sim en deploy
+- [x] Echte saves uit 0.9.45 testen in 0.11.0
+- [ ] Popup 0.11.0 inkorten met link naar changelog
+- [ ] Changelogpagina op directeursportif.app/changelog
+- [ ] Offline versie: changelog mag het spel niet vervangen
 - [x] Testsite voor de 2027-update online zetten
 - [ ] 2027-update doorlichten op de testsite
 - [x] Live koers: scrollen en profiel bij keuzes herstellen
@@ -22,11 +26,11 @@
 - [x] Bugs B5, B6 en B8: opslag, foutvanger en alerts
 - [x] Dubbele renners in U23 en profploeg opruimen
 - [x] Bug: marktregels op datum werken niet in 2027
-- [ ] Eigen ingreep en markt proefspelen op de testsite
+- [x] Eigen ingreep en markt proefspelen op de testsite
 - [x] U23-kaarten en uitslagen naar de testsite
 - [x] Bug: gestopte renners zonder naam in oude uitslagen
 - [x] Bug: zegeteller telt truien mee als zege
-- [ ] Jaarverslag proefspelen op de testsite
+- [x] Jaarverslag proefspelen op de testsite
 - [x] Bug: materiaaldoel wordt pas na de transfers geteld
 - [x] Bug: jaarknop op rennerskaart werkt maar één keer
 - [x] Markt: eigen kopje voor renners met een bod
