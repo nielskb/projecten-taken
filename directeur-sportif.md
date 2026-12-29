@@ -27,6 +27,7 @@
 - [x] Bug: jaarknop op rennerskaart werkt maar één keer
 - [x] Markt: eigen kopje voor renners met een bod
 - [x] Sponsordoelen hoger voor sterke ploegen
+- [x] Hogere zegedoelen ook in lopende saves
 - [ ] Iconen als echte PNG in de juiste maten
 - [ ] Oorzaak niet-herhaalbare simulatieruns vinden
 - [ ] Eén migratieketen in Save.laden()
