@@ -10,6 +10,10 @@
 - [x] Live koers: vroege aanval zichtbaar en met drie uitkomsten
 - [x] Herstel tijdens vooruit gesimuleerde rittenkoers
 - [ ] Routes 2027 invoeren zodra PCS ze publiceert
+- [x] Late transfers 2027 verwerken (stand 29 december)
+- [x] Routes Parijs-Nice en Tour of the Alps 2027
+- [ ] Route Vuelta 2027 invoeren na presentatie 14 januari
+- [ ] Licentie Picnic PostNL opnieuw nakijken na 1 januari
 - [ ] Routes Rwanda, Flèche du Sud en ZLM Tour aanvullen
 - [ ] NXT Classic naar half juni 2027 verplaatsen
 - [ ] Slovenië en CRO Race: rit eraf als route 2027 bekend is
