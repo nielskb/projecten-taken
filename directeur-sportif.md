@@ -1,6 +1,7 @@
 # Directeur Sportif
 ## Taken
 - [ ] v0.11.1 (uitnodigingen) committen en live zetten
+- [x] Live koers: kopgroep toont Kop in plaats van plustijd
 - [ ] Bug: soms U23-renner met naam van een prof
 - [x] Dubbele boekingen en drie grote rondes: fix afronden
 - [x] Release 0.11.0 live zetten
